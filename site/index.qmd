@@ -17,8 +17,8 @@ about:
 
 ---
 
-Hi, im Özay 
+Hi, I'm Özay 
 
-Im currently a masters student and very interested in doubly stochastic processes and their connections to survival analysis, including phase-type distributions, multistate models and also related stochastic processes. 
+I'm into all things statistics, but in particular into doubly stochastic processes and their connections to survival analysis, including phase-type distributions, multistate models and also related stochastic processes. 
 
 

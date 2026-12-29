@@ -1,0 +1,28 @@
+---
+title: "CV"
+toc: false
+---
+
+## Education
+
+**M.Sc. Data Science**, Bielefeld University
+
+- Master's thesis: *Continuous-time hidden semi-Markov models*
+
+**B.Sc. Computer Science**, Bielefeld University
+
+## Employment
+
+**Software Developer**, Bielefeld University  
+
+- Developing the server for the [UniMaps](https://www.uni-bielefeld.de/einrichtungen/zab/unimaps/) App
+
+**Student Assistant**, CITEC, Bielefeld University  
+ 
+- TRR 318, Project C05: *Creating explanations in collaborative human–machine knowledge exploration*
+
+## Software
+
+**Continuous-time hidden semi-Markov models**
+  
+- Implementation of the continuous-time hidden semi-Markov model developed in my Master's thesis, integrated into the R package [LaMa](https://janolefi.github.io/LaMa/) by Jan-Ole Fischer.
